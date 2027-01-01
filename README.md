@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="SijelPOS logo" width="140"></p>
+
 # SijelPOS: point-of-sale software for shops
 
 **[English](#english) · [Français](#français) · [العربية](#العربية)**
